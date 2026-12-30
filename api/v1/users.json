@@ -34,7 +34,7 @@
     "role": "rakesh",
     "apps": {
       "scan_automation": {
-        "status": "deactive",
+        "status": "active",
         "user_expiry": "31-12-2027"
       },
       "excel": {
