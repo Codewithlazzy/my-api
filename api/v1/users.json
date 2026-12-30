@@ -35,7 +35,7 @@
     "apps": {
       "scan_automation": {
         "status": "deactive",
-        "user_expiry": "31-12-2025"
+        "user_expiry": "31-12-2027"
       },
       "excel": {
         "status": "active",
